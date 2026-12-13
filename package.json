@@ -1,0 +1,19 @@
+{
+  "name": "stitchingvoices-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that lets an AI agent make videos out of what real people said on YouTube: search 130,000+ talks, interviews and podcasts by meaning, cut verbatim moments, and get a link that plays them as one story. Stdio bridge to the hosted server at https://stitchingvoices.com/mcp.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": { "stitchingvoices-mcp": "dist/index.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "start": "node dist/index.js", "prepare": "npm run build" },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "youtube", "transcripts", "video", "video-editing", "supercut", "quotes", "speech-search", "ai-video", "documentary"],
+  "author": "stitchingvoices.com",
+  "license": "MIT",
+  "homepage": "https://stitchingvoices.com/agents",
+  "bugs": { "url": "https://github.com/rozetyp/stitchingvoices-mcp/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/rozetyp/stitchingvoices-mcp.git" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.29.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.5.0" },
+  "engines": { "node": ">=18" }
+}
