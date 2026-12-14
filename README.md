@@ -64,10 +64,11 @@ This repository is a stdio server that forwards to the hosted one. It has no log
 }
 ```
 
-## Tools (6)
+## Tools (7)
 
 | Tool | Returns |
 |---|---|
+| `discover` | A map of everything the archive holds on a subject, before searching: moments that name it plus those nearest in meaning, grouped into threads in time order, each with what would surprise someone who knows only the headline. |
 | `search` | Moments where people said something, best first: the passage, its video, speaker's channel, date and times. Filter by title or channel words (to get a person's own voice) and by date. |
 | `get_transcript` | A video's words between two times, so the agent can read around a hit before it cuts. |
 | `get_video` | A video's title, channel, date, length and whether it is searchable yet. |
@@ -77,7 +78,7 @@ This repository is a stdio server that forwards to the hosted one. It has no log
 
 ## Limits
 
-Free key, per UTC day: 300 searches, 1,000 reads, 30 stories, 200 indexed videos. A clip is at most 120 seconds; a story at most 50 clips and 20 minutes.
+Free key, per UTC day: 300 searches, 20 discoveries, 1,000 reads, 30 stories, 200 indexed videos. A clip is at most 120 seconds; a story at most 50 clips and 20 minutes.
 
 ## How to edit a good story
 
