@@ -81,9 +81,21 @@ This repository is a stdio server that forwards to the hosted one. It has no log
 
 Free key, per UTC day: 300 searches, 20 discoveries, 1,000 reads, 30 stories, 200 indexed videos. A clip is at most 120 seconds; a story at most 50 clips and 20 minutes.
 
-## How to edit a good story
+## The skill: how to make a good story
 
-Open on the sharpest line. Cut each clip to where the point lands. Every clip should add something the last one did not. End on an outcome, not a summary. Labels carry the context the viewer needs (who, when, to whom). Guides: [stitchingvoices.com/guides](https://stitchingvoices.com/guides).
+The tools find and cut; the judgment is the hard part. [`skills/stitching-voices`](skills/stitching-voices) is an
+Agent Skill that teaches it: decide what the user wants out (a story, a supercut, the moment someone said something,
+documentary research, a cut list), find wide and choose narrow, the traps every agent falls into (a host's teaser
+instead of the moment, someone quoting the line, an unknown speaker, a clip that leans on something cut), and the
+story shapes that work.
+
+- **Claude Code:** copy `skills/stitching-voices` into `~/.claude/skills/`, or unzip
+  [stitchingvoices.com/skill.zip](https://stitchingvoices.com/skill.zip) there.
+- **Claude apps:** upload [the zip](https://stitchingvoices.com/skill.zip) under Settings, Capabilities, Skills.
+- **Any other agent:** point it at [SKILL.md](https://stitchingvoices.com/static/skill/stitching-voices/SKILL.md)
+  before the first story.
+
+The server also sends a short version of it to every agent when it connects.
 
 ## Also
 
