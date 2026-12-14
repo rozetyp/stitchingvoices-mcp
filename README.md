@@ -64,10 +64,11 @@ This repository is a stdio server that forwards to the hosted one. It has no log
 }
 ```
 
-## Tools (7)
+## Tools (8)
 
 | Tool | Returns |
 |---|---|
+| `timeline` | A word's life in the archive: when it was first said on camera, by whom, and how it spread month by month. |
 | `discover` | A map of everything the archive holds on a subject, before searching: moments that name it plus those nearest in meaning, grouped into threads in time order, each with what would surprise someone who knows only the headline. |
 | `search` | Moments where people said something, best first: the passage, its video, speaker's channel, date and times. Filter by title or channel words (to get a person's own voice) and by date. |
 | `get_transcript` | A video's words between two times, so the agent can read around a hit before it cuts. |
